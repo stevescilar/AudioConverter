@@ -73,7 +73,7 @@ python Audiconverter.py
 
 ## 🖼️ Screenshot
 
-*(Optional: Insert a screenshot of your GUI here)*
+![alt text](image.png)
 
 ---
 
